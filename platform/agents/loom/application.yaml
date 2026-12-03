@@ -12,7 +12,7 @@ spec:
     namespace: loom
   sources:
     - repoURL: https://github.com/ClickHouse/loom.git
-      targetRevision: 47b479dcdae4c089aef2690428fa4c9a8f54554c
+      targetRevision: 40732fbd7c4d0f9cbaadc48eff7cb2f68df96da1
       path: deploy/helm/loom
       helm:
         releaseName: loom
