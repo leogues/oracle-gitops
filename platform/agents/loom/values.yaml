@@ -2,7 +2,7 @@ image:
   tag: "1.3.0"
   digest: sha256:de44a3df7af74392c8fe149c360fa1d9c2f27ac579dd1a82ddaacbb99e373b5c
 
-replicaCount: 1
+replicaCount: 0
 publicBaseUrl: https://loom.leogues.com
 
 clickhouse:
