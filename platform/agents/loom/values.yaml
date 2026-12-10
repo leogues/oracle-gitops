@@ -57,6 +57,7 @@ resources:
     memory: 2Gi
 nodeSelector:
   kubernetes.io/arch: arm64
+  kubernetes.io/hostname: k3s-server-01
 
 cache:
   sizeLimit: 2Gi
@@ -69,3 +70,16 @@ podDisruptionBudget:
 # The policy in extras allows public HTTPS for OpenAI.
 networkPolicy:
   guardMetadata: false
+
+sandbox:
+  required: true
+  hostUsers: false
+  securityContext:
+    allowPrivilegeEscalation: true
+    seccompProfile:
+      type: Localhost
+      localhostProfile: loom-repo-sandbox.json
+    appArmorProfile:
+      type: Localhost
+      localhostProfile: loom-repo-sandbox
+    procMount: Unmasked
